@@ -1,0 +1,26 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab3/src/Figure.cpp" "CMakeFiles/gtest_lib.dir/src/Figure.cpp.o" "gcc" "CMakeFiles/gtest_lib.dir/src/Figure.cpp.o.d"
+  "/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab3/src/Rectangle.cpp" "CMakeFiles/gtest_lib.dir/src/Rectangle.cpp.o" "gcc" "CMakeFiles/gtest_lib.dir/src/Rectangle.cpp.o.d"
+  "/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab3/src/Square.cpp" "CMakeFiles/gtest_lib.dir/src/Square.cpp.o" "gcc" "CMakeFiles/gtest_lib.dir/src/Square.cpp.o.d"
+  "/home/demetrio/MyCodesZZZZZ/OOP_Labs/Lab3/src/Trapezium.cpp" "CMakeFiles/gtest_lib.dir/src/Trapezium.cpp.o" "gcc" "CMakeFiles/gtest_lib.dir/src/Trapezium.cpp.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")
